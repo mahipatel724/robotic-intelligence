@@ -3,6 +3,8 @@
 
 ### Assistive Robotics Research & Analytics Platform
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_App-278D83?style=for-the-badge)](https://robotic-intelligence.streamlit.app/)
+
 Robotic Intelligence is an interactive research platform designed to evaluate assistive robotic retrieval workflows, compare accessible control methods, and analyze system reliability through reproducible experiments.
 
 The platform establishes an analytical foundation for future integration with brain-computer interfaces and robotic manipulators.
